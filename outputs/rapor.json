@@ -1,0 +1,35 @@
+{
+  "bulgu_sayisi": 6,
+  "bulgular": [
+    {
+      "kural": "Bucket herkese açık",
+      "severity": "Critical",
+      "oneri": "Herkese açık erişimi kapat."
+    },
+    {
+      "kural": "MFA kapalı",
+      "severity": "High",
+      "oneri": "Çok faktörlü doğrulamayı aç."
+    },
+    {
+      "kural": "Disk şifresiz",
+      "severity": "High",
+      "oneri": "Disk şifrelemeyi aç."
+    },
+    {
+      "kural": "Parola politikası zayıf",
+      "severity": "Medium",
+      "oneri": "Minimum uzunluğu en az 12 yap."
+    },
+    {
+      "kural": "Gereğinden geniş yetki",
+      "severity": "High",
+      "oneri": "Yalnızca gerekli yetkileri ver."
+    },
+    {
+      "kural": "Log kaydı kapalı",
+      "severity": "Low",
+      "oneri": "Erişim kayıtlarını aç."
+    }
+  ]
+}

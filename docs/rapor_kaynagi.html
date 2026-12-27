@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><title>Bulut Tarayıcı Proje Raporu</title>
+<style>
+@page { size: A4; margin: 19mm; }
+body { font: 11pt/1.45 "Segoe UI", Arial, sans-serif; color:#17324d; }
+h1 { font-size:24pt; line-height:1.15; margin:0 0 12pt; }
+h2 { font-size:15pt; border-bottom:1px solid #a7bdd0; margin:17pt 0 6pt; }
+p { margin:5pt 0; } table { border-collapse:collapse; width:100%; font-size:10pt; }
+td,th { border:1px solid #a7bdd0; padding:5pt; text-align:left; }
+th { background:#e8f2fb; } .page { break-before:page; }
+img { display:block; width:85mm; margin:0 auto; }
+</style>
+<h1>Bulut Yapılandırma Güvenlik Tarayıcısı</h1>
+<p>Bulut Bilişimi ve Yapay Zekâ dersi · Proje raporu</p>
+<h2>İçindekiler</h2>
+<p>1. Yöntem ve algoritma<br>2. Bulgular<br>3. Değerlendirme ve sınırlılıklar</p>
+<h2>1. Yöntem ve algoritma</h2>
+<p>Python programı elle hazırlanan sahte JSON dosyasını okur. Altı ayarı kontrol eder. Bir koşul sağlanırsa bulguya kural adı, önem seviyesi ve öneri ekler. Sonuçları outputs/rapor.json dosyasına yazar. Gerçek bulut hesabına bağlanmaz.</p>
+<img src="akis.svg" alt="Tarama akışı">
+<h2 class="page">2. Bulgular</h2>
+<p>Örnek dosya ile çalıştırmada 6 bulgu elde edildi.</p>
+<table><tr><th>Bulgu</th><th>Seviye</th><th>Öneri</th></tr>
+<tr><td>Bucket herkese açık</td><td>Critical</td><td>Genel erişimi kapat</td></tr>
+<tr><td>MFA kapalı</td><td>High</td><td>MFA aç</td></tr>
+<tr><td>Disk şifresiz</td><td>High</td><td>Şifreleme aç</td></tr>
+<tr><td>Parola politikası zayıf</td><td>Medium</td><td>Minimum uzunluğu 12 yap</td></tr>
+<tr><td>Gereğinden geniş yetki</td><td>High</td><td>Yetkileri sınırla</td></tr>
+<tr><td>Log kaydı kapalı</td><td>Low</td><td>Logları aç</td></tr></table>
+<h2>3. Değerlendirme ve sınırlılıklar</h2>
+<p>Açık bucket kişisel veri içerirse yetkisiz erişim riski doğabilir. MFA eksikliği, zayıf parola ve geniş yetki hesap güvenliğini etkileyebilir. Şifresiz disk veri korumasını, kapalı log ise olayların incelenmesini zorlaştırabilir. KVKK açısından değerlendirme gerçek verinin niteliğine ve erişim koşullarına bağlıdır. Bu projede kişisel veri kullanılmamıştır.</p>
+<p>Tarayıcı yalnızca altı sabit kuralı inceler. Risk seviyeleri eğitim amaçlıdır. Gerçek servisleri taramaz. Eksik veya hatalı JSON alanları programın hata vermesine neden olabilir.</p>
+</html>

@@ -1,0 +1,8 @@
+{
+  "bucket_herkese_acik": true,
+  "mfa_aktif": false,
+  "disk_sifreli": false,
+  "minimum_parola_uzunlugu": 8,
+  "genis_yetki": true,
+  "log_aktif": false
+}
