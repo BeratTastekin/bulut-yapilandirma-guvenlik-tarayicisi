@@ -56,3 +56,16 @@ Herkese açık bucket kişisel veri içerirse yetkisiz erişime yol açabilir. K
 ## Teslim
 
 GitHub deposuna dosyaları ekleyin. Ders yönergesindeki en az 5 gerçek commit ve en az 2 farklı gün koşulunu kendi çalışma sürecinizde tamamlayın. LMS'ye Python dosyasını, aynı çıktı dosyasını ve PDF raporunu yükleyin. Sunumdan önce çalışan ekranın görüntüsünü alın.
+
+
+## Girdi alanları
+`ornek_ayarlar.json` aşağıdaki alanları içerir. Mantıksal değerler JSON biçiminde `true` veya `false` olarak yazılır.
+
+| Alan | Tür | Bulgu koşulu |
+| --- | --- | --- |
+| `bucket_herkese_acik` | boolean | `true` |
+| `mfa_aktif` | boolean | `false` |
+| `disk_sifreli` | boolean | `false` |
+| `minimum_parola_uzunlugu` | sayı | 12'den küçük |
+| `genis_yetki` | boolean | `true` |
+| `log_aktif` | boolean | `false` |
