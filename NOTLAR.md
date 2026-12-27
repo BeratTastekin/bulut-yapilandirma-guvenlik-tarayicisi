@@ -42,3 +42,18 @@ ornek_ayarlar.json içinde mfa_aktif değerini false yerine true yapın. Tekrar 
 - ensure_ascii=False Türkçe harflerin okunmasını sağlar.
 - print ekrana yazar. for her bulguyu sırayla gösterir.
 - __name__ kontrolü dosya doğrudan çalıştırıldığında main fonksiyonunu çağırır.
+
+
+## Manuel test planı
+
+Bu durumlar test planıdır; sonuçları çalıştırdıktan sonra kaydedin. Önce `ornek_ayarlar.json` dosyasının bir kopyasını alın.
+
+| Durum | Beklenen sonuç |
+| --- | --- |
+| Örnek dosyayı değiştirmeden çalıştır | 6 bulgu: 1 Critical, 3 High, 1 Medium, 1 Low |
+| Yalnızca `mfa_aktif` değerini `true` yap | MFA bulgusu kaybolur; 5 bulgu kalır |
+| `minimum_parola_uzunlugu` için 11 ve 12 değerlerini ayrı ayrı dene | 11'de parola bulgusu vardır; 12'de yoktur |
+| Tüm alanları güvenli değerlere getir | Bulgu listesi boş olur |
+| Bozuk JSON veya eksik alan kullan | Program hata verir; hata metni kaydedilir |
+
+Her denemeden sonra girdiyi geri yükleyip programı yeniden çalıştırın; terminal çıktısını ve `outputs/rapor.json` dosyasını karşılaştırın.
