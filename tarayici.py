@@ -5,6 +5,7 @@ TEMEL = Path(__file__).resolve().parent
 
 
 def tara(ayarlar):
+    # Her hatalı ayar için listeye bir bulgu eklenir.
     bulgular = []
 
     def ekle(kural, seviye, oneri):
@@ -26,6 +27,7 @@ def tara(ayarlar):
 
 
 def main():
+    # Sahte ayarları oku, kontrol et ve raporu kaydet.
     with (TEMEL / "ornek_ayarlar.json").open(encoding="utf-8") as dosya:
         ayarlar = json.load(dosya)
     bulgular = tara(ayarlar)
