@@ -5,6 +5,7 @@ Bu proje tamamen sahte bir JSON dosyasındaki ayarları kontrol eder. Gerçek bu
 ## Dosyalar
 
 - tarayici.py: Kontrol ve rapor oluşturma kodu
+- test_tarayici.py: Üç otomatik güvenlik tarama testi
 - ornek_ayarlar.json: Elle hazırlanmış sentetik veriler
 - outputs/rapor.json: Kodun ürettiği bulgular
 - docs/akis.svg: Akış şeması
@@ -20,6 +21,20 @@ python tarayici.py
 ```
 
 Windows'ta gerekirse `py tarayici.py` kullanın. Ek paket gerekmez. Sonuç outputs/rapor.json dosyasına yazılır.
+
+## Testleri çalıştırma
+
+```bash
+python test_tarayici.py
+```
+
+| Senaryo | Beklenen bulgu sayısı |
+|---|---:|
+| Tüm örnek güvenlik sorunları | 6 |
+| MFA açıldığında | 5 |
+| Tüm ayarlar düzeltildiğinde | 0 |
+
+Testler örnek JSON dosyasını değiştirmez. Üç kontrol de başarılı olursa ekranda başarı mesajı görünür.
 
 ## Kurallar ve örnek sonuç
 
